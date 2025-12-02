@@ -266,9 +266,3 @@ Các test chính:
 3. Với các API cần bảo vệ (ví dụ `GET /api/employees`):  
    - Thêm header: `Authorization: Bearer <token>`  
 4. Thử với role `USER` và `ADMIN` để thấy khác biệt quyền trên `employees`.
-
----
-
-Nếu bạn muốn mình bổ sung phần ERD hoặc ví dụ cụ thể về body request/response cho từng API, hãy nói rõ mình sẽ thêm vào README.
-
-
